@@ -1,0 +1,92 @@
+:root {
+  --bg-dark: #050a0e;
+  --card-bg: #0d141b;
+  --neon-cyan: #00f2ff;
+  --pass-green: #00ff88;
+  --fail-red: #ff4d4d;
+  --text-gray: #a0aec0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  width: 90%;
+  max-width: 800px;
+  margin-top: 50px;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid #1a2633;
+  border-radius: 4px;
+}
+
+.header h1 {
+  color: var(--neon-cyan);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 2px solid var(--neon-cyan);
+  padding-bottom: 10px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 15px;
+  background: rgba(0, 242, 255, 0.05);
+}
+
+input {
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+  padding: 10px;
+  flex: 1;
+}
+
+button {
+  background: var(--neon-cyan);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px var(--neon-cyan);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  color: var(--text-gray);
+  border-bottom: 1px solid #333;
+  padding: 10px;
+}
+
+td {
+  padding: 15px 10px;
+  border-bottom: 1px solid #1a2633;
+}
+
+.status-pass { color: var(--pass-green); font-weight: bold; }
+.status-fail { color: var(--fail-red); font-weight: bold; }
+
+.update-box {
+  display: flex;
+  gap: 5px;
+}
+
+.update-box input { width: 60px; } 
