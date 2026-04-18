@@ -23,4 +23,4 @@ const StudentTable = ({ students, onUpdate }) => {
     </table>
   );
 };
-export default StudentTable;
+export default StudentTable; 
